@@ -38,7 +38,7 @@
 
 | Repository | Stack | Overview |
 | :--- | :--- | :--- |
-| [**KavitaAndroid**](https://github.com/Emellane/KavitaAndroid) | `Kotlin` | Native Android client for Kavita built with Kotlin and Jetpack Compose. |
+| [**KaviReader**](https://github.com/Emellane/KaviReader) | `Kotlin` | Native Android client for Kavita built with Kotlin and Jetpack Compose. |
 | [**Menure**](https://github.com/Emellane/Menure) | `Kotlin` | Native Android music streaming client for Navidrome / Subsonic (Compose, Hilt, Cast, Offline). |
 | [**Jellyseerr**](https://github.com/Emellane/Jellyseerr) | `TypeScript` | Custom media request & management web app (React, Express, SQLite) for Jellyfin, Radarr & Sonarr. |
 | [**jellyfin-iptv-fr**](https://github.com/Emellane/jellyfin-iptv-fr) | `Python` | Auto-updated French IPTV playlist (HD/SD, deduplicated) and full XMLTV TV guide for Jellyfin. |
