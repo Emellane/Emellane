@@ -43,6 +43,7 @@
 | [**Jellyseerr**](https://github.com/Emellane/Jellyseerr) | `TypeScript` | Custom media request & management web app (React, Express, SQLite) for Jellyfin, Radarr & Sonarr. |
 | [**jellyfin-iptv-fr**](https://github.com/Emellane/jellyfin-iptv-fr) | `Python` | Auto-updated French IPTV playlist (HD/SD, deduplicated) and full XMLTV TV guide for Jellyfin. |
 | [**scene-release-parser**](https://github.com/Emellane/scene-release-parser) | `JavaScript` | Library for parsing scene release names into structured, human-readable metadata (patched fork). |
+| [**Vault-X**](https://github.com/Emellane/Vault-X) | `TypeScript` | Modern password & passphrase generator and strength analyzer built with React, Vite & Tailwind CSS. |
 
 ---
 
