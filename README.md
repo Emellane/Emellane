@@ -38,6 +38,9 @@
 
 | Repository | Stack | Overview |
 | :--- | :--- | :--- |
+| [**KavitaAndroid**](https://github.com/Emellane/KavitaAndroid) | `Kotlin` | Native Android client for Kavita built with Kotlin and Jetpack Compose. |
+| [**Menure**](https://github.com/Emellane/Menure) | `Kotlin` | Native Android application built with Kotlin, Jetpack Compose, and Hilt. |
+| [**Jellyseerr**](https://github.com/Emellane/Jellyseerr) | `TypeScript` | Custom media request & management web app (React, Express, SQLite) for Jellyfin, Radarr & Sonarr. |
 | [**jellyfin-iptv-fr**](https://github.com/Emellane/jellyfin-iptv-fr) | `Python` | Auto-updated French IPTV playlist (HD/SD, deduplicated) and full XMLTV TV guide for Jellyfin. |
 | [**scene-release-parser**](https://github.com/Emellane/scene-release-parser) | `JavaScript` | Library for parsing scene release names into structured, human-readable metadata (patched fork). |
 
