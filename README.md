@@ -1,53 +1,59 @@
 <div align="center">
 
-# Hi, I'm Emellane 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=160&section=header&text=Emellane&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%2C%20Android%20%26%20Systems%20Developer&descSize=16&descAlignY=60&descColor=cbd5e1" width="100%" alt="Emellane Banner" />
 
-**Full-Stack, Android & Systems Developer · TypeScript, React, Node.js, Python, Kotlin & C/C++**
+<p>
+  <a href="https://github.com/Emellane?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Public-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Emellane?style=for-the-badge&color=1e293b&labelColor=0f172a" alt="Followers" />
+  <!-- Uncomment when ready:
+  <a href="https://linkedin.com/in/YOUR-PROFILE">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  -->
+</p>
 
-*Building real-time web dashboards, Android apps, native C/C++ tools, Discord ecosystems, and self-hosted automation.*
-
-[![GitHub followers](https://img.shields.io/github/followers/Emellane?style=flat-square&logo=github)](https://github.com/Emellane)
-<!-- Uncomment and add your links:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/YOUR-PROFILE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-111827?style=flat-square&logo=vercel)](https://your-site.dev)
--->
+*Designing real-time web platforms, native Android & C/C++ applications, and automated self-hosted infrastructure.*
 
 </div>
 
 ---
 
-### 🚀 What I Build
+### Engineering Focus
 
-- 🌐 **Full-Stack Web Apps & Admin Panels** — **React**, **TypeScript**, **Vite**, **Tailwind CSS** paired with **Fastify** / **Express**, **WebSockets**, **Zod**, **SQLite** (`better-sqlite3`), and **Prisma**.
-- 📱 **Android & Smart TV Apps** — Native **Android** apps in **Kotlin** (**Gradle**), plus **LG webOS** integration & remote control tooling.
-- ⚙️ **Native & Systems Engineering** — **C / C++** with **CMake**, **PowerShell** & **Bash** system optimization, native media playback, and homebrew tooling.
-- 🤖 **Discord Bots & AI Automation** — Custom bots with **Discord.js**, real-time web dashboards, voice pipelines (**FFmpeg**, **Opus**), scraping (**Cheerio**), and **Gemini AI** integrations.
-- 🎬 **Self-Hosted Media & Infra** — **Python** & **Docker** services for **Jellyfin**, **Jellyseerr**, `*arr` stacks (**Sonarr / Radarr / Prowlarr**), XMLTV/M3U pipelines, and **Caddy** HTTPS reverse-proxy setups.
+| Domain | Stack & Capabilities |
+| :--- | :--- |
+| **Full-Stack Web** | `TypeScript`, `React`, `Vite`, `Tailwind CSS`, `Fastify`, `Express`, `WebSockets`, `Zod`, `SQLite`, `Prisma` |
+| **Android & Smart TV** | `Kotlin`, `Android (Gradle)`, `LG webOS` integration & remote control tooling |
+| **Native & Systems** | `C`, `C++`, `CMake`, `PowerShell`, `Bash`, system optimization & native media playback |
+| **Automation & Bots** | `Python`, `Discord.js` (Voice / `FFmpeg` / `Opus`), `Cheerio`, `node-cron`, `Gemini AI` |
+| **Self-Hosted & Infra** | `Docker`, `Caddy (SSL/TLS)`, `Jellyfin`, `Jellyseerr`, `*arr` stack, `XMLTV / M3U` pipelines |
 
 ---
 
-### 📌 Featured Public Repositories
+### Featured Repositories
 
-| Project | Stack | Description |
+| Repository | Stack | Overview |
 | :--- | :--- | :--- |
 | [**jellyfin-iptv-fr**](https://github.com/Emellane/jellyfin-iptv-fr) | `Python` | Auto-updated French IPTV playlist (HD/SD, deduplicated) and full XMLTV TV guide for Jellyfin. |
-| [**scene-release-parser**](https://github.com/Emellane/scene-release-parser) | `JavaScript` | Library for parsing scene release names into structured, human-readable data (patched fork). |
+| [**scene-release-parser**](https://github.com/Emellane/scene-release-parser) | `JavaScript` | Library for parsing scene release names into structured, human-readable metadata (patched fork). |
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,kotlin,androidstudio,cpp,c,cmake,prisma,sqlite,discordjs,docker,linux,powershell,git,github,vscode" alt="Tech Stack" />
-</p>
-
-**Also working with:** `Fastify` · `WebSockets` · `Zod` · `Recharts` · `FFmpeg` · `Caddy (SSL/TLS)` · `Gemini AI` · `LG webOS` · `Cheerio` · `mIRC / Tcl`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,kotlin,androidstudio,cpp,c,cmake,prisma,sqlite,discordjs,docker,linux,powershell,git,github,vscode&perline=11" alt="Tech Stack" />
+</div>
 
 ---
 
-### 📊 GitHub Activity
+### GitHub Metrics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Emellane&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emellane&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Emellane&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emellane&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=90&section=footer" width="100%" alt="Footer" />
