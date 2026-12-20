@@ -2,9 +2,9 @@
 
 # Hi, I'm Emellane 👋
 
-**Full-Stack Developer · TypeScript, React, Node.js & Python**
+**Full-Stack, Android & Systems Developer · TypeScript, React, Node.js, Python, Kotlin & C/C++**
 
-*Building real-time web dashboards, Discord ecosystems, data parsers, and self-hosted media automation.*
+*Building real-time web dashboards, Android apps, native C/C++ tools, Discord ecosystems, and self-hosted automation.*
 
 [![GitHub followers](https://img.shields.io/github/followers/Emellane?style=flat-square&logo=github)](https://github.com/Emellane)
 <!-- Uncomment and add your links:
@@ -19,9 +19,10 @@
 ### 🚀 What I Build
 
 - 🌐 **Full-Stack Web Apps & Admin Panels** — **React**, **TypeScript**, **Vite**, **Tailwind CSS** paired with **Fastify** / **Express**, **WebSockets**, **Zod**, **SQLite** (`better-sqlite3`), and **Prisma**.
-- 🤖 **Discord Bots & Voice Systems** — Custom bots with **Discord.js**, real-time web control panels, audio/voice pipelines (**FFmpeg**, **Opus**), RSS/scraping (**Cheerio**), and **Gemini AI** integrations.
-- 🎬 **Self-Hosted Media & Automation** — **Python** & **Node.js** pipelines for **Jellyfin**, **Jellyseerr**, `*arr` stacks (**Sonarr / Radarr / Prowlarr**), XMLTV/M3U generation, and **Caddy** HTTPS reverse-proxy setups.
-- 🔍 **Data Parsing & Protocol Tooling** — Structured release/metadata parsers, regex engines, real-time relay monitors, and **IRC / ADC** automation.
+- 📱 **Android & Smart TV Apps** — Native **Android** apps in **Kotlin** (**Gradle**), plus **LG webOS** integration & remote control tooling.
+- ⚙️ **Native & Systems Engineering** — **C / C++** with **CMake**, **PowerShell** & **Bash** system optimization, native media playback, and homebrew tooling.
+- 🤖 **Discord Bots & AI Automation** — Custom bots with **Discord.js**, real-time web dashboards, voice pipelines (**FFmpeg**, **Opus**), scraping (**Cheerio**), and **Gemini AI** integrations.
+- 🎬 **Self-Hosted Media & Infra** — **Python** & **Docker** services for **Jellyfin**, **Jellyseerr**, `*arr` stacks (**Sonarr / Radarr / Prowlarr**), XMLTV/M3U pipelines, and **Caddy** HTTPS reverse-proxy setups.
 
 ---
 
@@ -37,10 +38,10 @@
 ### 🧰 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,prisma,sqlite,discordjs,linux,git,github,vscode" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,kotlin,androidstudio,cpp,c,cmake,prisma,sqlite,discordjs,docker,linux,powershell,git,github,vscode" alt="Tech Stack" />
 </p>
 
-**Also working with:** `Fastify` · `WebSockets` · `Zod` · `Recharts` · `FFmpeg` · `Caddy (SSL/TLS)` · `Gemini AI` · `Cheerio` · `mIRC / Tcl`
+**Also working with:** `Fastify` · `WebSockets` · `Zod` · `Recharts` · `FFmpeg` · `Caddy (SSL/TLS)` · `Gemini AI` · `LG webOS` · `Cheerio` · `mIRC / Tcl`
 
 ---
 
