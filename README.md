@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=160&section=header&text=Emellane&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%2C%20Android%20%26%20Systems%20Developer&descSize=16&descAlignY=60&descColor=cbd5e1" width="100%" alt="Emellane Banner" />
+# Emellane
+
+**Full-Stack, Android & Systems Developer**
 
 <p>
   <a href="https://github.com/Emellane?tab=repositories">
