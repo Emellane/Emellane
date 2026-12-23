@@ -27,7 +27,8 @@
 | Domain | Stack & Capabilities |
 | :--- | :--- |
 | **Full-Stack Web** | `TypeScript`, `React`, `Vite`, `Tailwind CSS`, `Fastify`, `Express`, `WebSockets`, `Zod`, `SQLite`, `Prisma` |
-| **Android & Smart TV** | `Kotlin`, `Android (Gradle)`, `LG webOS` integration & remote control tooling |
+| **Android & Smart TV** | `Kotlin`, `Jetpack Compose`, `Material 3`, `Hilt`, `Android (Gradle)`, `Chromecast`, `LG webOS` integration & remote control tooling |
+| **Privacy-First Mobile** | Offline-only apps, zero third-party runtime dependencies, no ads, minimal permissions |
 | **Native & Systems** | `C`, `C++`, `CMake`, `PowerShell`, `Bash`, system optimization & native media playback |
 | **Automation & Bots** | `Python`, `Discord.js` (Voice / `FFmpeg` / `Opus`), `Cheerio`, `node-cron`, `Gemini AI` |
 | **Self-Hosted & Infra** | `Docker`, `Caddy (SSL/TLS)`, `Jellyfin`, `Jellyseerr`, `*arr` stack, `XMLTV / M3U` pipelines |
@@ -38,19 +39,21 @@
 
 | Repository | Stack | Overview |
 | :--- | :--- | :--- |
+| [**Pouls**](https://github.com/Emellane/pouls) | `Kotlin` | Real-time Android network speed monitor in the notification shade or a floating pill — no ads, no `INTERNET` permission. [Showcase](https://emellane.github.io/pouls/) |
+| [**Gestionnaire**](https://github.com/Emellane/gestionnaire-fichiers) | `Kotlin` | Local-only Android file manager with a French UI, dark Graphite theme, ZIP viewer, 30-day trash, storage analysis & SHA-256 duplicate detection. |
 | [**KaviReader**](https://github.com/Emellane/KaviReader) | `Kotlin` | Native Android client for Kavita built with Kotlin and Jetpack Compose. |
 | [**Menure**](https://github.com/Emellane/Menure) | `Kotlin` | Native Android music streaming client for Navidrome / Subsonic (Compose, Hilt, Cast, Offline). |
-| [**Jellyseerr**](https://github.com/Emellane/Jellyseerr) | `TypeScript` | Custom media request & management web app (React, Express, SQLite) for Jellyfin, Radarr & Sonarr. |
-| [**jellyfin-iptv-fr**](https://github.com/Emellane/jellyfin-iptv-fr) | `Python` | Auto-updated French IPTV playlist (HD/SD, deduplicated) and full XMLTV TV guide for Jellyfin. |
+| [**Jellyseerr**](https://github.com/Emellane/Jellyseerr) | `TypeScript` | Custom media request & management web app (React, Express, SQLite) for Jellyfin, Radarr, Sonarr, qBittorrent & TMDB. |
+| [**Vault-X**](https://github.com/Emellane/Vault-X) | `TypeScript` | Client-side cryptographic password & passphrase generator and real-time strength analyzer (React 19, Vite, Tailwind CSS). |
+| [**jellyfin-iptv-fr**](https://github.com/Emellane/jellyfin-iptv-fr) | `Python` | Auto-updated French IPTV playlist (HD/SD, deduplicated) and full XMLTV TV guide for Jellyfin, powered by GitHub Actions. |
 | [**scene-release-parser**](https://github.com/Emellane/scene-release-parser) | `JavaScript` | Library for parsing scene release names into structured, human-readable metadata (patched fork). |
-| [**Vault-X**](https://github.com/Emellane/Vault-X) | `TypeScript` | Modern password & passphrase generator and strength analyzer built with React, Vite & Tailwind CSS. |
 
 ---
 
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,kotlin,androidstudio,cpp,c,cmake,prisma,sqlite,discordjs,docker,linux,powershell,git,github,vscode&perline=11" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,kotlin,androidstudio,jetpackcompose,gradle,cpp,c,cmake,prisma,sqlite,discordjs,docker,linux,powershell,git,github,githubactions,vscode&perline=13" alt="Tech Stack" />
 </div>
 
 ---
